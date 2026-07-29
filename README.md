@@ -4,7 +4,12 @@ My name is Milana Cap. I am a WordPress engineer, a WordPress Documentation Team
 
 If you would like to see me in your city/conference, feel free to email me at [speaking@developerka.org](mailto:speaking@developerka.org).
 
+You can also [hire me on Toptal](https://www.toptal.com/developers/resume/milana-cap#XMe1GL) ![Toptal icon](https://talent.toptal.com/portal/static/media/production-16x16.a23b2f7b.png)
+
 Thank you so much for dropping by 🍪
+
+
+
 
 <!--
 **zzap/zzap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

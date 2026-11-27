@@ -1,14 +1,10 @@
-### Hi there 👋
+Documentation Systems Architect | WordPress Engineer | Open-Source Advocate
 
-My name is Milana Cap. I am a WordPress engineer, a WordPress Documentation Team rep, and a software documentation system architect. I also do a lot of public speaking and live coding with WordPress and WP-CLI. 
+I design and build systems that make software knowledge and comprehension accessible, maintainable, and scalable for both humans and AI. I develop open-source tools that automate workflows, connect source code to documentation, and address documentation drift.
 
-If you would like to see me in your city/conference, feel free to email me at [speaking@developerka.org](mailto:speaking@developerka.org).
+Currently building documentation infrastructure for FAIR, a Linux Foundation project, co-rep of the WordPress Documentation team, and contributing to the WordPress Plugin Review team. A special time is saved for my pet project, started at CloudFest Hackathon 2026 [Doc2Me](https://github.com/Doc2Me).
 
-You can also [hire me on Toptal](https://www.toptal.com/developers/resume/milana-cap#XMe1GL) ![Toptal icon](https://talent.toptal.com/portal/static/media/production-16x16.a23b2f7b.png)
-
-Thank you so much for dropping by 🍪
-
-
+International conference speaker and workshop instructor, delivering advanced development talks with live coding demonstrations. Experienced community organiser involved in development-focused conferences in Novi Sad and multiple WordCamps, including WordCamp Europe (2018, 2019, 2026, 2027).
 
 
 <!--
